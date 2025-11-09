@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 13
+names: ['Acanthuridae -Surgeonfishes-', 'Balistidae -Triggerfishes-', 'Carangidae -Jacks-', 'Ephippidae -Spadefishes-', 'Labridae -Wrasse-', 'Lutjanidae -Snappers-', 'Pomacanthidae -Angelfishes-', 'Pomacentridae -Damselfishes-', 'Scaridae -Parrotfishes-', 'Scombridae -Tunas-', 'Serranidae -Groupers-', 'Shark -Selachimorpha-', 'Zanclidae -Moorish Idol-']
+
+roboflow:
+  workspace: harshit-chopra-lkvu9
+  project: fish-species-fmt6s
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/harshit-chopra-lkvu9/fish-species-fmt6s/dataset/1
